@@ -7,7 +7,6 @@ This roadmap provides a rough outline of my plans for Sodium in Minecraft. As wi
 - [ ] Localization support for our user interface
 
 ## Release 0.3
-- [ ] Shader module framework
 - [ ] GPU-accelerated chunk occlusion culling 
 - [ ] GPU-accelerated billboard particle rendering
 - [ ] Shader-based entity rendering
