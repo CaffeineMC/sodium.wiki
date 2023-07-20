@@ -2,7 +2,7 @@
 
 As of a recent driver update, you will likely experience severe performance and stability issues when using a NVIDIA GPU.
 
-This problem is caused by the NVIDIA forcefully enabling "Threaded Optimization" when it detects Minecraft. Despite the name, these optimizations only cause severe performance issues and crashes when Sodium is installed. Even when they work correctly, they do not improve performance.
+This problem is caused by the NVIDIA forcefully enabling a software hack called "Threaded Optimizations" when it detects Minecraft. Despite the name, these optimizations only cause severe performance issues and crashes when Sodium is installed. Even when they work correctly (which is rare), they do not improve performance.
 
 To workaround the problem, you must modify your launcher and/or system configuration to prevent the NVIDIA drivers from detecting the presence of Minecraft. Because of how the detection logic varies between Windows and Linux, the steps are slightly different between the two operating systems.
 
@@ -10,12 +10,9 @@ To workaround the problem, you must modify your launcher and/or system configura
 
 ##### For Windows users
 
-Unfortunately, due to the way that NVIDIA has hacked these optimizations into their own driver, it is not possible to actually 
-fix the problem on Windows.
-
 The only solution is to use a third-party launcher which is known to not be detected by the drivers (such as [Prism Launcher](https://prismlauncher.org/), which we strongly recommend).
 
-**Using either the official Minecraft launcher or the CurseForge launcher will not work!** There is a very low chance that launchers besides Prism Launcher will work correctly, due to a few key technical differences which it has.
+**Using either the official Minecraft launcher or the CurseForge launcher will not work!** There is a very low chance that launchers besides Prism Launcher will work correctly, because most launchers will purposefully announce that they are, in fact, running Minecraft.
 
 ##### For Linux users
 
@@ -33,7 +30,7 @@ If you are using [Prism Launcher](https://prismlauncher.org/), then you can simp
 
 You _must_ have driver version 15.33.53.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. You will need to install an updated driver using the instructions found [here](https://github.com/CaffeineMC/sodium-fabric/issues/899).
 
-#### 10th Generation or later only (Intel UHD Graphics, Intel Xe Graphics)
+#### 10th Generation and later (Intel UHD Graphics, Intel Xe Graphics)
 
 On some computers, you may encounter issues where chunks will "flicker" in and out of existence when placing or breaking blocks. This problem can be fixed by installing the [latest drivers](https://www.intel.com/content/www/us/en/download-center/home.html) for your GPU. 
 
@@ -41,14 +38,14 @@ On some computers, you may encounter issues where chunks will "flicker" in and o
 
 ### AMD GPUs
 
-#### Terascale 2 (on Windows only)
+#### Terascale 2 (Windows only)
 
 Older versions of Sodium do not work correctly on these graphics cards, resulting in an empty world where
 no chunks or blocks are rendered. You must upgrade to Sodium 0.4.10 or newer to resolve the problem.
 
 For more information, see the GitHub issue found [here](https://github.com/CaffeineMC/sodium-fabric/issues/1646).
 
-#### Vega 56/64 (on Linux only)
+#### Vega 56/64 (Linux only)
 
 The game will not render correctly when using recent versions of Mesa/Linux, and you may experience hard
 lock-ups or crashes of the entire computer when attempting to run Minecraft with Sodium installed.
