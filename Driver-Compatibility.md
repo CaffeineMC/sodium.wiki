@@ -2,7 +2,7 @@ Many issues with Sodium are caused by out-of-date, incompatible, or broken graph
 
 ### NVIDIA GPUs
 
-As of a recent driver update, you will likely experience severe performance and stability issues when using a NVIDIA GPU.
+As of a recent driver update, you will likely experience severe performance and stability issues when using a NVIDIA GPU. You must either upgrade to Sodium 0.5.0 (and later), or otherwise follow the instructions below.
 
 This problem is caused by the NVIDIA forcefully enabling a software hack called "Threaded Optimizations" when it detects Minecraft. Despite the name, these optimizations only cause severe performance issues and crashes when Sodium is installed. Even when they work correctly (which is rare), they do not improve performance.
 
