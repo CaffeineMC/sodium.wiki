@@ -4,4 +4,4 @@
   - [Intel GPUs](Driver-Compatibility#intel-gpus)
 
 - [Known Issues](Known-Issues)
-  - [RivaTuner Statistics Server (RTSS)](Known-Issues#rivatuner-statistics-server-rtss-is-incompatible)
+  - [RivaTuner Statistics Server (RTSS)](Known-Issues#rtss-incompatible)
