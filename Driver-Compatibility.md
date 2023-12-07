@@ -26,18 +26,6 @@ If you are using [Prism Launcher](https://prismlauncher.org/), then you can simp
 
 ---
 
-### Intel GPUs
-
-#### 4th Generation only (Intel HD 2500/4000)
-
-You _must_ have driver version 15.33.53.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. You will need to install an updated driver using the instructions found [here](https://github.com/CaffeineMC/sodium-fabric/issues/899).
-
-#### 10th Generation and later (Intel UHD Graphics, Intel Xe Graphics)
-
-On some computers, you may encounter issues where chunks will "flicker" in and out of existence when placing or breaking blocks. This problem can be fixed by installing the [latest drivers](https://www.intel.com/content/www/us/en/download-center/home.html) for your GPU. 
-
----
-
 ### AMD GPUs
 
 #### Terascale 2 (Windows only)
@@ -56,3 +44,15 @@ We do not know of a guaranteed way to fix this problem. You can try using the [_
 OpenGL-on-Vulkan implementation) with recent versions of Mesa, but you may find that performance is much worse.
 
 For more information on this problem, please see the [GitHub issue](https://github.com/CaffeineMC/sodium-fabric/issues/1792).
+
+---
+
+### Intel GPUs
+
+#### 4th Generation only (Intel HD 2500/4000)
+
+You _must_ have driver version 15.33.53.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. You will need to install an updated driver using the instructions found [here](https://github.com/CaffeineMC/sodium-fabric/issues/899).
+
+#### 10th Generation and later (Intel UHD Graphics, Intel Xe Graphics)
+
+On some computers, you may encounter issues where chunks will "flicker" in and out of existence when placing or breaking blocks. This problem can be fixed by installing the [latest drivers](https://www.intel.com/content/www/us/en/download-center/home.html) for your GPU. 
