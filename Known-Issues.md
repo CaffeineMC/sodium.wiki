@@ -1,6 +1,6 @@
 # [RivaTuner Statistics Server (RTSS) is incompatible](#rtss-incompatible)
 
-**Description:** When the RivaTuner Statistics Server (RTSS) is running, you will likely experience extreme performance problems in Minecraft, and your hard drive may be filled up by the excessive number of errors being written to the game's log file.
+**Description:** When certain versions of the RivaTuner Statistics Server (RTSS) is running, you will likely experience extreme performance problems in Minecraft, and your hard drive may be filled up by the excessive number of errors being written to the game's log file.
 
 **Affects versions:** Sodium 0.5.0 (and newer)
 
@@ -18,10 +18,12 @@ You must either fully disable (or uninstall) the RivaTuner Statistics Server app
 
 ### Solution: Allow the game to run regardless (for advanced users only)
 
+If you have upgraded to the latest version of RivaTuner (version 7.3.4 or newer) then you can try forcing the game to run anyways, even in the presence of RivaTuner.
+
 > [!WARNING]
 > We don't recommend doing this, and we will not provide support for any issues which may happen if you choose to use this option. We do not know the exact set of conditions which cause this bug to happen, and so we're trusting that you do know with this option.
 
-You can ask Sodium to ignore the presence of RTSS by modifying your launcher's profile to include the following JVM argument:
+This can be done by modifying your launcher's profile to include the following JVM argument:
 
     -Dsodium.checks.win32.rtss=false
 
