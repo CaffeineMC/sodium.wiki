@@ -1,0 +1,1 @@
+Resource packs using "core shaders" are not supported.
