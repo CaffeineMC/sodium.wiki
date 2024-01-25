@@ -34,14 +34,14 @@ If you are using [Prism Launcher](https://prismlauncher.org/), then you can simp
 
 ### [AMD GPUs](#amd-gpus)
 
-#### [Terascale 2 (Windows only)](#windows-amd-terascale2)
+#### [Terascale 2 - Radeon HD 5000/6000 Series (Windows only)](#windows-amd-terascale2)
 
 Older versions of Sodium do not work correctly on these graphics cards, resulting in an empty world where
 no chunks or blocks are rendered. You must upgrade to Sodium 0.4.10 or newer to resolve the problem.
 
 For more information, see the GitHub issue found [here](https://github.com/CaffeineMC/sodium-fabric/issues/1646).
 
-#### [Vega 56/64 (Linux only)](#linux-amd-vega)
+#### [GCN 5th Generation - Radeon RX Vega 56/64 (Linux only)](#linux-amd-vega)
 
 The game will not render correctly when using recent versions of Mesa/Linux, and you may experience hard
 lock-ups or crashes of the entire computer when attempting to run Minecraft with Sodium installed.
@@ -58,10 +58,10 @@ For more information on this problem, please see the [GitHub issue](https://gith
 > [!IMPORTANT]
 > When upgrading the Intel graphics driver, you must download and install the driver update from Intel's website. You cannot use Windows Update or Device Manager to install updates.
 
-#### [4th Generation only (Intel HD 2500/4000)](#windows-intel-gen7)
+#### [Gen7 Graphics - Ivy Bridge, Haswell, and Bay Trail](#windows-intel-gen7)
 
 You _must_ have driver version 15.33.53.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. You will need to install an updated driver using the instructions found [here](https://github.com/CaffeineMC/sodium-fabric/issues/899).
 
-#### [10th Generation and later (Intel UHD Graphics, Intel Xe Graphics)](#windows-intel-gen11)
+#### [Gen11 Graphics - Ice Lake](#windows-intel-gen11)
 
 On some computers, you may encounter issues where chunks will "flicker" in and out of existence when placing or breaking blocks. This problem can be fixed by installing the [latest drivers](https://www.intel.com/content/www/us/en/download-center/home.html) for your GPU. 
