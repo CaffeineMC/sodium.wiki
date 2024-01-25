@@ -3,7 +3,7 @@
 
 ### Modrinth Launcher (recommended)
 
-For the easiest installation, we recommend using the [Modrinth Launcher](https://modrinth.com/launcher). It's lightweight, reasonably quick, and only takes a few clicks to set up. Once you have it installed, you can install Sodium (and other mods) by simply searching for them within the application.
+For the easiest installation, we recommend using the [Modrinth Launcher](https://modrinth.com/app). It's lightweight, reasonably quick, and only takes a few clicks to set up. Once you have it installed, you can install Sodium (and other mods) by simply searching for them within the application.
 
 ### Other launchers
 
