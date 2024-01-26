@@ -7,3 +7,5 @@
 
 - [Known Issues](Known-Issues)
   - [RivaTuner Statistics Server (RTSS)](Known-Issues#rtss-incompatible)
+
+- [Resource Packs](Resource-Packs)
