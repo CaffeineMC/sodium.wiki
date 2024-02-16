@@ -1,10 +1,10 @@
 # [RivaTuner Statistics Server (RTSS) is incompatible](#rtss-incompatible)
 
-**Description:** When certain versions of the RivaTuner Statistics Server (RTSS) is running, you will likely experience extreme performance problems in Minecraft, and your hard drive may be filled up by the excessive number of errors being written to the game's log file.
+**Description:** When incompatible versions of the RivaTuner Statistics Server (RTSS) are present (version 7.3.3 or older), you will likely experience extreme performance problems in Minecraft, and your hard drive may be filled up by the excessive number of errors being written to the game's log file.
 
 **Affects versions:** Sodium 0.5.0 (and newer)
 
-**Mitigation:** Sodium 0.5.4 (and newer) will detect whether the RivaTuner Statistics Server is running, and will crash the game to prevent these extreme issues.
+**Mitigation:** Sodium 0.5.7 (and newer) will automatically detect whether an incompatible version of RivaTuner Statistics Server is running, and will crash the game to prevent these extreme issues.
 
 ### Solution: Disable the RivaTuner Statistics Server
 
