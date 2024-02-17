@@ -2,7 +2,7 @@ Many issues with Sodium are caused by out-of-date, incompatible, or broken graph
 
 
 > [!IMPORTANT]
-> You should **NEVER** use _Windows Update_ or _Device Manager_ to search for updated graphics drivers. This includes any other third-party "utility" that offers to install the drivers for you. You should **ALWAYS** download the drivers for your hardware from the original manufacturer's website ([NVIDIA](https://www.nvidia.com/download/index.aspx), [AMD](https://www.amd.com/en/support), [Intel](https://www.intel.com/content/www/us/en/download-center/home.html)). 
+> You should **NEVER** use _Windows Update_ or _Device Manager_ to search for updated graphics drivers. This includes any other "utility" that offers to install the drivers for you (such as Intel's Driver Support Assistant). You should **ALWAYS** download the drivers for your hardware from the original manufacturer's website ([NVIDIA](https://www.nvidia.com/download/index.aspx), [AMD](https://www.amd.com/en/support), [Intel](https://www.intel.com/content/www/us/en/download-center/home.html)). 
 
 ### [NVIDIA GPUs](#nvidia-gpus)
 
@@ -59,9 +59,9 @@ For more information on this problem, please see the [GitHub issue](https://gith
 #### [Gen7 Graphics - Ivy Bridge, Haswell, and Bay Trail (2012 - 2013)](#windows-intel-gen7)
 ##### List of affected CPU models found [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen7).
 
-You _must_ have driver version 15.33.53.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. You will need to install an updated driver using the instructions found [here](https://github.com/CaffeineMC/sodium-fabric/issues/899).
+You _must_ have driver version 15.33.53.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. This problem can only be fixed by installing the latest drivers from [here](https://www.intel.com/content/www/us/en/download/18606/intel-graphics-driver-for-windows-15-33.html).
 
 #### [Gen11 Graphics - Ice Lake (2019)](#windows-intel-gen11)
 ##### List of affected CPU models found [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen11).
 
-On some computers, you may encounter issues where chunks will "flicker" in and out of existence when placing or breaking blocks. This problem can be fixed by installing the [latest drivers](https://www.intel.com/content/www/us/en/download-center/home.html) for your GPU. 
+On some computers, you may encounter issues where parts of the world "flicker" when placing or breaking blocks. This is caused by a graphics driver bug, and can only be fixed by installing the latest drivers from [here](https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html).
