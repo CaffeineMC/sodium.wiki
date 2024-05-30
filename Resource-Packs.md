@@ -8,7 +8,7 @@ If you are using one of the following resource packs, you can uninstall them and
 
 - Disabling fog effects (see the [No Fog](https://modrinth.com/mod/no_fog) mod)
 - Connected textures (see the [Continuity](https://modrinth.com/mod/continuity) mod)
-- ... to be filled out...
+- [And other Fabric Mods you can find on Modrinth.](https://modrinth.com/mods)
 
 ### Technical Details
 
