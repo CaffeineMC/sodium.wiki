@@ -40,11 +40,7 @@ For more information, see the GitHub issue found [here](https://github.com/Caffe
 
 #### [GCN 5th Generation - Radeon RX Vega 56/64 (Linux only)](#linux-amd-vega)
 
-The game will not render correctly when using recent versions of Mesa/Linux, and you may experience hard
-lock-ups or crashes of the entire computer when attempting to run Minecraft with Sodium installed.
-
-We do not know of a guaranteed way to fix this problem. You can try using the [_Zink graphics driver_](https://docs.mesa3d.org/drivers/zink.html) (an
-OpenGL-on-Vulkan implementation) with recent versions of Mesa, but you may find that performance is much worse.
+Some older versions of Mesa (v23.1.1 through v24.0.3) have bugs which cause the game to not render correctly and sometimes even crash the entire system. Mesa v24.0.4 fixes the regression and allows for normal functioning again. You may need to update your system to get the latest versions of Mesa.
 
 For more information on this problem, please see the [GitHub issue](https://github.com/CaffeineMC/sodium-fabric/issues/1792).
 
