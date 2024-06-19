@@ -4,24 +4,24 @@ Many issues with Sodium are caused by out-of-date, incompatible, or broken graph
 > [!IMPORTANT]
 > You should **NEVER** use _Windows Update_ or _Device Manager_ to search for updated graphics drivers. This includes any other "utility" that offers to install the drivers for you (such as Intel's Driver Support Assistant). You should **ALWAYS** download the drivers for your hardware from the original manufacturer's website ([NVIDIA](https://www.nvidia.com/download/index.aspx), [AMD](https://www.amd.com/en/support), [Intel](https://www.intel.com/content/www/us/en/download-center/home.html)). 
 
-### [NVIDIA GPUs](#nvidia-gpus)
+## [NVIDIA GPUs](#nvidia-gpus)
 
 Some older versions of the NVIDIA Graphics Driver are known to not work correctly with Sodium. You must [update your graphics drivers](https://www.nvidia.com/download/index.aspx) to version 536.23 (or newer) in order to solve this problem. The game will refuse to launch if you have an older version installed, and this check cannot be disabled.
 
-#### Additional steps needed for Minecraft 1.19 (and older)
+### Additional steps needed for Minecraft 1.19 (and older)
 
 The latest versions of the NVIDIA graphics driver will forcefully enable a software hack called "Threaded Optimizations" when it detects Minecraft. Despite the name, these optimizations only cause severe performance issues and crashes when Sodium is installed. Even when they work correctly (which is rare), they do not improve performance
 
 To workaround the problem, you must modify your launcher and/or system configuration to prevent the NVIDIA drivers from detecting the presence of Minecraft. Because of how the detection logic varies between Windows and Linux, the steps are slightly different between the two operating systems.
 
-##### [For Windows users](#nvidia-threaded-optimizations-windows)
+#### [For Windows users](#nvidia-threaded-optimizations-windows)
 
 The only solution is to use a third-party launcher which is known to not be detected by the drivers (such as [Prism Launcher](https://prismlauncher.org/), which we strongly recommend).
 
 > [!WARNING]
 > **Using either the official Minecraft launcher or the CurseForge launcher will not work!** There is a very low chance that launchers besides Prism Launcher will work correctly, because most launchers will purposefully announce that they are, in fact, running Minecraft.
 
-##### [For Linux users](#nvidia-threaded-optimizations-linux)
+#### [For Linux users](#nvidia-threaded-optimizations-linux)
 
 You must set the environment variable `__GL_THREADED_OPTIMIZATIONS` to `0` in order to workaround the problem on Linux systems. The [Arch Linux wiki](https://wiki.archlinux.org/title/Environment_variables) provides a general overview of how you can do this, but the exact steps you should take will depend on how your launcher was installed, and the Linux distribution you are using. You should configure this environment variable *only for Minecraft*, and not globally.
 
@@ -29,7 +29,7 @@ You must set the environment variable `__GL_THREADED_OPTIMIZATIONS` to `0` in or
 
 ---
 
-### [AMD GPUs](#amd-gpus)
+## [AMD GPUs](#amd-gpus)
 
 #### [Terascale 2 - Radeon HD 5000/6000 Series (Windows only)](#windows-amd-terascale2)
 
@@ -50,7 +50,7 @@ For more information on this problem, please see the [GitHub issue](https://gith
 
 ---
 
-### [Intel GPUs](#intel-gpus)
+## [Intel GPUs](#intel-gpus)
 
 #### [Gen7 Graphics - Ivy Bridge, Haswell, and Bay Trail (2012 - 2013)](#windows-intel-gen7)
 ##### List of affected CPU models found [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen7).
