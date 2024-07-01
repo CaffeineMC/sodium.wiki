@@ -5,6 +5,8 @@
   - [AMD GPUs](Driver-Compatibility#amd-gpus)
   - [Intel GPUs](Driver-Compatibility#intel-gpus)
 
+- [LWJGL Compatibility](LWJGL-Compatibility)
+
 - [Known Issues](Known-Issues)
   - [RivaTuner Statistics Server (RTSS)](Known-Issues#rtss-incompatible)
 
