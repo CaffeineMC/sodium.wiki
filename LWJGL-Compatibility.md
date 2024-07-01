@@ -1,6 +1,6 @@
 ## LWJGL Compatibility
 
-Sodium requires the explicit version of LWJGL intended for your version of Minecraft. However, in some cases, third-party launchers may be using the incorrect version of LWJGL; you may have to manually fix this.
+Sodium [requires](https://github.com/CaffeineMC/sodium-fabric/issues/2561) the explicit version of LWJGL intended for your version of Minecraft. However, in some cases, third-party launchers may be using the incorrect version of LWJGL; you may have to manually fix this.
 
 ### MultiMC or Prism Launcher
 
