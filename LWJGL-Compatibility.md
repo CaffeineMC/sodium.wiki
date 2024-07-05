@@ -12,7 +12,5 @@ To resolve this, right-click the instance in your launcher, choose "Edit...", an
 
 ### Feather Client
 
-The Feather Client is not supported, and it is currently not possible for users to solve this issue. The only solution is to use another launcher, such as the [Modrinth Launcher](https://modrinth.com/app), which is lightweight and easy to use.
-
-(Furthermore, by using an alternative launcher, you are ensuring that mod authors are fairly compensated for their work, since Feather Client steals code and redistributes many mods, while providing zero percent of their revenue to the original authors.)
+The Feather Client is not supported, and it is currently not possible for users to solve this issue, as it is a bug in their launcher. The only solution is to use another launcher, such as the [Modrinth Launcher](https://modrinth.com/app), which is lightweight and easy to use.
 
