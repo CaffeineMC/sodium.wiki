@@ -8,9 +8,9 @@ Many issues with Sodium are caused by out-of-date, incompatible, or broken graph
 
 Some older versions of the NVIDIA Graphics Driver are known to not work correctly with Sodium. You must [update your graphics drivers](https://www.nvidia.com/download/index.aspx) to version 536.23 (or newer) in order to solve this problem. The game will refuse to launch if you have an older version installed, and this check cannot be disabled.
 
-### Additional steps needed for Minecraft 1.19 (and older)
+#### Additional steps needed for Minecraft 1.19 (and older)
 
-The latest versions of the NVIDIA graphics driver will forcefully enable a software hack called "Threaded Optimizations" when it detects Minecraft. Despite the name, these optimizations only cause severe performance issues and crashes when Sodium is installed. Even when they work correctly (which is rare), they do not improve performance
+The latest versions of the NVIDIA graphics driver will forcefully enable a software hack called "Threaded Optimizations" when it detects Minecraft. Despite the name, these optimizations only cause severe performance issues and crashes when Sodium is installed. Even when they work correctly (which is rare), they do not improve performance.
 
 To workaround the problem, you must modify your launcher and/or system configuration to prevent the NVIDIA drivers from detecting the presence of Minecraft. Because of how the detection logic varies between Windows and Linux, the steps are slightly different between the two operating systems.
 
