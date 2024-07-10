@@ -50,10 +50,12 @@ For more information on this problem, please see the [GitHub issue](https://gith
 
 #### [Gen7 Graphics - Ivy Bridge, Haswell, and Bay Trail (2012 - 2013)](#windows-intel-gen7)
 ##### List of affected CPU models found [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen7).
+_Also known as "Intel HD Graphics 2500" and "Intel HD Graphics 4000" on 3rd Generation Intel CPUs._
 
 You _must_ have driver version 10.18.10.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. This problem can only be fixed by installing the latest drivers from [here](https://www.intel.com/content/www/us/en/download/18606/intel-graphics-driver-for-windows-15-33.html).
 
 #### [Gen11 Graphics - Ice Lake (2019)](#windows-intel-gen11)
 ##### List of affected CPU models found [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen11).
+_Also known as "Intel UHD Graphics" and "Intel Iris Plus Graphics" on 10th Generation Intel CPUs._
 
 On some computers, you may encounter issues where parts of the world "flicker" when placing or breaking blocks. This is caused by a graphics driver bug, and can only be fixed by installing the latest drivers from [here](https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html).
