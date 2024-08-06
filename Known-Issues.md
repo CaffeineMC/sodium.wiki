@@ -32,3 +32,17 @@ You will likely also need to disable the following option from in-game in order 
     Options > Video Settings > Performance > Use No Error Context
  
 Please note however that this does not guarantee that everything will work correctly, since RTSS will still be modifying the OpenGL context in ways that Sodium may not expect.
+
+# [ASUS GPU Tweak III is incompatible](#asus-gtiii-incompatible)
+
+**Description:** When ASUS GPU Tweak III is installed, it will inject itself into all processes which are not blacklisted. Because of bugs in the application, it will cause Minecraft (even when Sodium is not installed) to run very slowly and render incorrectly.
+
+### Solution #1: Add the Java Runtime to the application blacklist
+
+Open the settings for ASUS GPU Tweak III, and scroll down until you see the option labeled "Blacklist". Click the toggle button to enable it, and then click "Browse for file...". In the file picker that appears, navigate to where your Java runtime is installed, and select the `javaw.exe` file under the `bin` directory.
+
+You may need to restart your computer in order for these changes to take effect.
+
+### Solution #2: Uninstall ASUS GPU Tweak III from the computer
+
+If you are unable to resolve the problem by adding the Java runtime to the application blacklist, then you can uninstall ASUS's application from your computer to fix the problem.
