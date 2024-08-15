@@ -23,9 +23,11 @@ The only solution is to use a third-party launcher which is known to not be dete
 
 #### [For Linux users](#nvidia-threaded-optimizations-linux)
 
-You must set the environment variable `__GL_THREADED_OPTIMIZATIONS` to `0` in order to workaround the problem on Linux systems. The [Arch Linux wiki](https://wiki.archlinux.org/title/Environment_variables) provides a general overview of how you can do this, but the exact steps you should take will depend on how your launcher was installed, and the Linux distribution you are using. You should configure this environment variable *only for Minecraft*, and not globally.
+You must set the environment variable `__GL_THREADED_OPTIMIZATIONS` to `0` in order to workaround the problem on Linux systems.
 
-**If you are using [Prism Launcher](https://prismlauncher.org/),** then you can simply set the "wrapper command" within your instance's settings to `env __GL_THREADED_OPTIMIZATIONS=0`.
+**If you are using [Prism Launcher](https://prismlauncher.org/),** then you can do this simply by modifying the "Environment Variables" options under your instance's settings.
+
+Otherwise, the [Arch Linux wiki](https://wiki.archlinux.org/title/Environment_variables) provides a general overview of how you can do this, but the exact steps you should take will depend on how your launcher was installed, and the Linux distribution you are using. Note that you should configure this environment variable *only for Minecraft*, and not globally.
 
 ---
 
