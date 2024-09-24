@@ -22,3 +22,6 @@ When writing mods for multiple mod loaders, it no longer becomes necessary to su
 
 ##### Sodium has a large and vibrant community.
 There is an ever growing community which help to provide support to both users and mod authors. We also receive many contributions to the project from volunteers around the globe, just take a look at the project's [revision history](https://github.com/CaffeineMC/sodium-fabric/commits/dev/).
+
+##### Sodium fairly rewards mod developers.
+The developers of Sodium and other addon mods do not receive any revenue from third-party forks which combine these works, even though they often generate more revenue for themselves than the official upstream version.
