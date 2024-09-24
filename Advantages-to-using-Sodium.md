@@ -21,4 +21,4 @@ There is an endless sea of third-party software and hardware drivers that can ca
 When writing mods for multiple mod loaders, it no longer becomes necessary to support code paths for different rendering mods, since the same code in your mod will work both on NeoForge and Fabric.
 
 ##### Sodium has a large and vibrant community.
-There is an ever growing community which help to provide support to both users and mod authors. We also receive many contributions to the project from volunteers around the globe.
+There is an ever growing community which help to provide support to both users and mod authors. We also receive many contributions to the project from volunteers around the globe, just take a look at the project's [revision history](https://github.com/CaffeineMC/sodium-fabric/commits/dev/).
