@@ -25,3 +25,8 @@ There is an ever growing community which help to provide support to both users a
 
 ##### Sodium fairly rewards mod developers.
 The developers of Sodium and other addon mods do not receive any revenue from third-party forks which combine these works, even though they often generate more revenue for themselves than the official upstream version.
+
+##### Sodium enables a healthy ecosystem of mods.
+Because third-party forks of Sodium are generally not compatible with addon mods, it is often the case that users are left downloading an out-of-date and unsupported version of all their other mods from a third-party source.
+
+This makes installing mods much more difficult, and it causes a lot of effort to be unnecessarily spent on porting mods rather than actually improving the original version. Additionally, the authors of the original mod no longer receive any revenue for their work, which severely hurts the community that is creating these mods in the first place.
