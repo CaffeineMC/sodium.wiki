@@ -2,7 +2,7 @@ Sodium makes use of multiple configuration files, each of which is described bel
 
 ### sodium-options.json
 
-This file stores all the configuration options which are intended to be accessible by the user. There is really no reason to edit this file by hand, unless you are experiencing crashes due to incompatible options being configured.
+This file stores all the configuration options which are normally accessible from the in-game settings. There is really no reason to edit this file by hand, unless you are experiencing crashes due to incompatible options being configured.
 
 The file will be regenerated with default settings at the next game's launch if deleted. 
 
