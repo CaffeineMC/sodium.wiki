@@ -2,7 +2,7 @@
 
 Last updated: October 29th, 2024
 
-| Minecraft version  | Fabric / Quilt        | NeoForge           | Classic Forge       |
+| Minecraft          | Fabric                | NeoForge           | LexForge            |
 | ------------------ | --------------------- | ------------------ | ------------------- |
 | 1.21.2 - 1.21.3    | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
 | 1.21.1             | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
@@ -23,7 +23,7 @@ These versions are officially supported by our team, and will receive updates fo
 These versions are officially supported by our team, but will only receive updates for bug fixes and maintenance.
 
 ##### ⚠️ Deprecated
-These versions are historical only and won't receive future updates. There may be limited community support available for these downloads.
+These versions are historical only and won't receive future updates. There may be only limited community support available.
 
 ##### 🚫 Unavailable
 There are no downloads available for these versions. 
