@@ -23,7 +23,7 @@ These versions are officially supported by our team, and will receive updates fo
 These versions are officially supported by our team, but will generally only receive updates for bug fixes and maintenance.
 
 ##### ⚠️ Deprecated
-These versions are historical only and won't receive future updates. There may be only limited community support available.
+These versions are historical only and won't receive future updates. There may only be limited community support available.
 
 ##### 🚫 Unavailable
 There are no downloads available for these versions. 
