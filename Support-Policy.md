@@ -12,13 +12,13 @@
 ### About our support policy
 
 ##### ✅ Current
-These downloads are officially supported, and will receive updates for new features and bug fixes.
+These downloads are officially supported by our team, and will receive updates for new features and bug fixes.
 
 ##### ❄️ Long-term support
-These downloads are officially supported, but will only receive updates for bug fixes and maintenance.
+These downloads are officially supported by our team, but will only receive updates for bug fixes and maintenance.
 
 ##### ⚠️ Deprecated
-The downloads are historical only and won't receive future updates.
+These downloads are historical only and won't receive future updates. There may be limited community support available for these downloads.
 
 ##### 🚫 Unsupported
 There are no available downloads for this version.
