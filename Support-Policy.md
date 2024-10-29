@@ -9,7 +9,7 @@ Last updated: October 29th, 2024
 | 1.20.2 - 1.20.6    | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
 | 1.20.1             | ❄️ Long-term support  | ⚠️ Deprecated       | ⚠️ Deprecated       |
 | 1.20.0             | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
-| 1.19.x and older   | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
+| 1.19.x - 1.16.x    | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
 | 1.15.x and older   | 🚫 Unavailable        | 🚫 Unavailable      | 🚫 Unavailable      |
 
 ------
