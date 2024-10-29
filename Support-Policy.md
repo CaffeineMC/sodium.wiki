@@ -2,15 +2,15 @@
 
 Last updated: October 29th, 2024
 
-| Minecraft          | Fabric                | NeoForge           | LexForge            |
+| Minecraft          | Fabric                | NeoForge           | Classic Forge       |
 | ------------------ | --------------------- | ------------------ | ------------------- |
 | 1.21.2 - 1.21.3    | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
 | 1.21.1             | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
 | 1.20.2 - 1.20.6    | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
 | 1.20.1             | ❄️ Long-term support  | ⚠️ Deprecated       | ⚠️ Deprecated       |
-| 1.20.0             | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
-| 1.19.x - 1.16.x    | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
-| 1.15.x and older   | 🚫 Unavailable        | 🚫 Unavailable      | 🚫 Unavailable      |
+| 1.20.0             | ⚠️ Deprecated         | n/a                 | 🚫 Unavailable      |
+| 1.19.x - 1.16.x    | ⚠️ Deprecated         | n/a                | 🚫 Unavailable      |
+| 1.15.x and older   | 🚫 Unavailable        | n/a                | 🚫 Unavailable      |
 
 ------
 
