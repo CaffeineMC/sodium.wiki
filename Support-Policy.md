@@ -17,10 +17,10 @@ Last updated: October 29th, 2024
 ### About our support policy
 
 ##### ✅ Current
-These versions are officially supported by our team, and will receive updates for new features and bug fixes.
+These versions are officially supported by our team, and will receive updates for new features, optimizations, and bug fixes.
 
 ##### ❄️ Long-term support
-These versions are officially supported by our team, but will only receive updates for bug fixes and maintenance.
+These versions are officially supported by our team, but will generally only receive updates for bug fixes and maintenance.
 
 ##### ⚠️ Deprecated
 These versions are historical only and won't receive future updates. There may be only limited community support available.
