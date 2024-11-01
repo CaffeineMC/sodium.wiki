@@ -4,7 +4,7 @@ Last updated: November 1st, 2024
 
 | Minecraft          | Fabric                | NeoForge           | "Classic" Forge     |
 | ------------------ | --------------------- | ------------------ | ------------------- |
-| 1.21.3 (latest)    | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
+| 1.21.2 - 1.21.3    | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
 | 1.21.1             | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
 | 1.21.0             | ⚠️ Deprecated         | ⚠️ Deprecated       | 🚫 Unavailable      |
 | 1.20.2 - 1.20.6    | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
