@@ -4,16 +4,14 @@ Last updated: November 1st, 2024
 
 | Minecraft          | Fabric                | NeoForge           | "Classic" Forge     |
 | ------------------ | --------------------- | ------------------ | ------------------- |
+| 1.21.4             | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
 | 1.21.2 - 1.21.3    | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
 | 1.21.1             | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
 | 1.21.0             | ⚠️ Deprecated         | ⚠️ Deprecated       | 🚫 Unavailable      |
 | 1.20.2 - 1.20.6    | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
 | 1.20.1             | ❄️ Long-term support  | ⚠️ Deprecated       | ⚠️ Deprecated       |
 | 1.20.0             | ⚠️ Deprecated         | n/a                | 🚫 Unavailable      |
-| 1.19.x             | ⚠️ Deprecated         | n/a                | 🚫 Unavailable      |
-| 1.18.x             | ⚠️ Deprecated         | n/a                | 🚫 Unavailable      |
-| 1.17.x             | ⚠️ Deprecated         | n/a                | 🚫 Unavailable      |
-| 1.16.x             | ⚠️ Deprecated         | n/a                | 🚫 Unavailable      |
+| 1.19.x and older   | ⚠️ Deprecated         | n/a                | 🚫 Unavailable      |
 | 1.15.x and older   | 🚫 Unavailable        | n/a                | 🚫 Unavailable      |
 
 ------
