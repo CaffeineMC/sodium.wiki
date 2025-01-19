@@ -54,7 +54,7 @@ For more information on this problem, please see the [GitHub issue](https://gith
 ##### List of affected CPU models found [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen7).
 _Also known as "Intel HD Graphics 2500" and "Intel HD Graphics 4000" on 3rd Generation Intel CPUs._
 
-You _must_ have driver version 10.18.10.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. This problem can only be fixed by installing the latest drivers from [here](https://www.intel.com/content/www/us/en/download/18606/intel-graphics-driver-for-windows-15-33.html).
+You _must_ have driver version 10.18.10.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. **This problem can only be fixed by installing the latest drivers from [here](https://www.intel.com/content/www/us/en/download/18606/intel-graphics-driver-for-windows-15-33.html).**
 
 > [!IMPORTANT]
 > On some computers, this driver update may refuse to install with an error saying it is "not validated for your computer." If this happens, you will need to manually install the driver using [this guide](https://www.intel.com/content/www/us/en/support/articles/000057389/graphics.html).
