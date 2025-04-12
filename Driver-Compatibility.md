@@ -50,17 +50,18 @@ For more information on this problem, please see the [GitHub issue](https://gith
 
 ## [Intel GPUs](#intel-gpus)
 
-#### [Gen7 Graphics - Ivy Bridge, Haswell, and Bay Trail (2012 - 2013)](#windows-intel-gen7)
-##### List of affected CPU models found [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen7).
-_Also known as "Intel HD Graphics 2500" and "Intel HD Graphics 4000" on 3rd Generation Intel CPUs._
+> [!NOTE]
+> You may not recognize the Intel model names or generations on this page, because they refer to the _Intel Graphics generation_, and not the _Intel Processor generation_. For information on how to identify the integrated graphics in your system, please see [Intel's documentation](https://www.intel.com/content/www/us/en/support/articles/000005510/graphics.html).
+
+> [!IMPORTANT]
+> On some computers, the Intel Graphics driver may refuse to install with an error saying it is "not validated for your computer." If this happens, you will need to manually install the driver using [this guide](https://www.intel.com/content/www/us/en/support/articles/000057389/graphics.html).
+
+#### [Gen7 Graphics - Found on Ivy Bridge, Haswell, and Bay Trail processors (2012 - 2013)](#windows-intel-gen7)
+<i><sup>Also known as "Intel HD Graphics 2500" and "Intel HD Graphics 4000" on 3rd Generation Intel CPUs. For a complete listing of affected processor models, see [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen7).</sup></i>
 
 You _must_ have driver version 10.18.10.5161 or newer installed, as the drivers which Windows 10 installs automatically are not compatible with Sodium and will cause the game to freeze or crash at startup. **This problem can only be fixed by installing the latest drivers from [here](https://www.intel.com/content/www/us/en/download/18606/intel-graphics-driver-for-windows-15-33.html).**
 
-> [!IMPORTANT]
-> On some computers, this driver update may refuse to install with an error saying it is "not validated for your computer." If this happens, you will need to manually install the driver using [this guide](https://www.intel.com/content/www/us/en/support/articles/000057389/graphics.html).
-
-#### [Gen11 Graphics - Ice Lake (2019)](#windows-intel-gen11)
-##### List of affected CPU models found [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen11).
-_Also known as "Intel UHD Graphics" and "Intel Iris Plus Graphics" on 10th Generation Intel CPUs._
+#### [Gen11 Graphics - Found on Ice Lake processors (2019)](#windows-intel-gen11)
+<i><sup>Also known as "Intel UHD Graphics" and "Intel Iris Plus Graphics" on 10th Generation Intel CPUs. For a complete listing of affected processor models, see [here](https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units#Gen11).</sup></i>
 
 On some computers, you may encounter issues where parts of the world "flicker" when placing or breaking blocks. This is caused by a graphics driver bug, and can only be fixed by installing the latest drivers from [here](https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html).
