@@ -9,8 +9,8 @@ _If you are looking for an OptiFine-like experience, we can recommend using the 
 
 ### Other launchers
 
-Like most mods, Sodium depends on _Fabric Loader_ to load itself. Because there are so many different Minecraft launchers, it is generally difficult for us to provide instructions for each one. The [Fabric Wiki](https://fabricmc.net/wiki/player:tutorials:start#installing_fabric_loader) is an excellent resource if you need help with installing the Fabric Loader.
+Like most mods, Sodium depends on _Fabric Loader_ to load itself. Because there are so many different Minecraft launchers, it is generally difficult for us to provide instructions for each one. The [Fabric documentation](https://docs.fabricmc.net/players/installing-fabric) is an excellent resource if you need help with installing the Fabric Loader.
 
 Once you have installed the Fabric Loader, you can then [download Sodium](https://modrinth.com/mod/sodium) from our official Modrinth page. Keep in mind that you should download the version of Sodium which is listed as compatible with your desired version of Minecraft.
 
-For most people, installing the mod is as simple as dropping it into your mods folder (which is located in the `.minecraft` folder your launcher uses). But if you need more help, you can look at [these instructions](https://fabricmc.net/wiki/player:tutorials:adding_mods).
+For most people, installing the mod is as simple as dropping it into your mods folder (which is located in the `.minecraft` folder your launcher uses). But if you need more help, you can look at [these instructions](https://docs.fabricmc.net/players/installing-mods).
