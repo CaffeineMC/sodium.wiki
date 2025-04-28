@@ -21,6 +21,10 @@ We only provide official support for the launchers mentioned above. If your laun
 
 ## Next Steps (optional)
 
+### Installing Additional Language Support
+
+Currently, Sodium does not provide support for languages other than English. You can install a [resource pack](https://modrinth.com/resourcepack/translations-for-sodium) to add support for 45+ spoken languages, including Spanish, Russian, Chinese, and many more. We intend to improve language support in a future version of Sodium.
+ 
 ### Installing Additional Mods
 
 Many players will want to install additional third-party mods to further enhance their experience. This list is provided as a helpful starting point for players wanting to get their feet wet, but is not a comprehensive list. You can find more mods-- many of which are compatible with Sodium-- on [Modrinth](https://modrinth.com/mods).
