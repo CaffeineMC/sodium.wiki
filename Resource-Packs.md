@@ -6,9 +6,6 @@ Many resource packs depend on functionality that has historically been provided 
 
 Minecraft's internal shaders are referred to as "Core Shaders" by the community. Some resource packs provide replacements for the game's internal shaders, which is not supported when using Sodium. You may receive an in-game warning when attempting to load these resource packs.
 
-> [!NOTE] 
-> Fun fact: The term "Core Shaders" is a misnomer that appeared because these shaders were used in the transition to  _OpenGL **Core**_, which required all usages of legacy fixed-function rendering code to be replaced with shaders. The most useful way to describe them would be as _internal shaders_, which is how they are referred to in the rest of this page.
-
 While Mojang _technically_ allows resource packs to modify internal shaders, they have been very clear that doing so **unsupported and unstable.** This means the shader interface may change between updates _without_ there being a bump in the resource pack version, and that resource packs using core shaders could break suddenly with updates.
 
 Because these internal shaders are, well, **internal** to the rendering implementation, it is generally not possible for any alternative renderer to provide compatibility with them. To be clear, the reason Sodium doesn't support replacing internal shaders is because doing so _is impossible._
