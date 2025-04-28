@@ -1,6 +1,6 @@
 For the best experience, we encourage you to use one of the recommended third-party launchers listed below, as they are much easier to use thanks to their built-in support for downloading and managing mods.
 
-However, we also understand that some users may be unwilling or unable to install other launchers, especially if their Minecraft account is managed by a parental guardian. If this is the case, you can always use the [official Minecraft launcher](https://www.minecraft.net/en-us/download) to install your mods, and you will receive the same level of support from our team.
+However, we also understand that some users may be unwilling or unable to install other launchers, especially if their Minecraft account is managed by a parental guardian. If this is the case, you can always use the [official Minecraft launcher](https://www.minecraft.net/en-us/download) to install your mods, which comes with the same level of support from our team.
 
 ## 🌟 Recommended third-party launchers
 
