@@ -18,7 +18,7 @@ Some users have found that Prism Launcher's interface can be a little challengin
 
 ## 💩 Launchers with known issues
 
-This is not an exhaustive list, but represents the launchers we most frequently see issues with. If you are using a launcher mentioned here, then we strongly recommend you instead switch to using one of the high-quality recommendations provided above.
+This is not an exhaustive list, but represents the launchers we most frequently see issues with. If you are using a launcher mentioned here, then we strongly encourage you to switch to using one of the recommended launchers mentioned above.
 
 ### CurseForge/Overwolf Launcher
 
