@@ -1,16 +1,28 @@
+Since Minecraft does not officially support modding, you must install a supported _mod loader_ before you can install any mods. Sodium supports many different mod loaders (depending on which version of Minecraft you are playing), but only one mod loader can be used at any given time.
+
+- Fabric Loader (supported since Minecraft 1.15)
+- Quilt Loader (supported since Minecraft 1.17)
+- NeoForged (supported since Minecraft 1.21)
+
+The following guides will walk you through installing the _Fabric Loader_ for your launcher of choice, which is our recommendation for players that are just getting started with Minecraft modding. Fabric Loader is very minimal out of the box and does not change Minecraft's gameplay or behavior in any manner.
+
+For detailed instructions on how to install the Fabric Loader, select the launcher you are using below.
+
 > [!NOTE]
-> If you are using an older computer, please make sure you have read the [Driver Compatibility](https://github.com/CaffeineMC/sodium-fabric/wiki/Driver-Compatibility) page before installing Sodium. It contains important instructions on how to prevent crashes and other performance problems which are commonly caused by out-of-date graphics drivers.
+> These guides are written by the _Fabric Loader team_ (an independent group of volunteers), and clicking the links below will redirect you to their official website. If you have problems with the instructions, please read the next section for information on how you can get help.
 
-### Modrinth Launcher (recommended)
+- [Prism Launcher](https://wiki.fabricmc.net/player:tutorials:third-party:prism) (third-party; recommended)
+- [Modrinth Launcher](https://wiki.fabricmc.net/player:tutorials:third-party:modrinth) (third-party; recommended)
+- [Official Minecraft Launcher](https://docs.fabricmc.net/players/installing-fabric) (for players who cannot use third-party launchers)
 
-For the easiest installation, we recommend using the [Modrinth Launcher](https://modrinth.com/app). It's lightweight, reasonably quick, and only takes a few clicks to set up. Once you have it installed, you can install Sodium (and other mods) by simply searching for them within the application.
+We only provide official support for the launchers mentioned above. If your launcher is not listed here, consider switching to a [recommended third-party launcher](https://github.com/CaffeineMC/sodium/wiki/Supported-Launchers) for the best experience.
 
-_If you are looking for an OptiFine-like experience, we can recommend using the [Additive mod pack](https://modrinth.com/modpack/additive), which includes extra mods that enable additional customization and special resource pack features._
+### Need help?
 
-### Other launchers
+Many issues with Sodium are caused by out-of-date, incompatible, or broken graphics drivers. Most often, these problems can be resolved by simply [updating your graphics drivers](https://github.com/CaffeineMC/sodium-fabric/wiki/Driver-Compatibility) to the latest version, which is easy and free.
 
-Like most mods, Sodium depends on _Fabric Loader_ to load itself. Because there are so many different Minecraft launchers, it is generally difficult for us to provide instructions for each one. The [Fabric documentation](https://docs.fabricmc.net/players/installing-fabric) is an excellent resource if you need help with installing the Fabric Loader.
+If you are still having issues, feel free to ask for help on our [Discord server](https://caffeinemc.net/discord).
 
-Once you have installed the Fabric Loader, you can then [download Sodium](https://modrinth.com/mod/sodium) from our official Modrinth page. Keep in mind that you should download the version of Sodium which is listed as compatible with your desired version of Minecraft.
+### Looking for more?
 
-For most people, installing the mod is as simple as dropping it into your mods folder (which is located in the `.minecraft` folder your launcher uses). But if you need more help, you can look at [these instructions](https://docs.fabricmc.net/players/installing-mods).
+If you are looking for an OptiFine-like experience, we can recommend using the [Additive mod pack](https://modrinth.com/modpack/additive), which includes extra mods that enable additional customization and special resource pack features. This mod pack, like many others, can be installed using any of the [recommended third-party launcher](https://github.com/CaffeineMC/sodium/wiki/Supported-Launchers).
