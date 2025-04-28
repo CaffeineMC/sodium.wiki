@@ -9,7 +9,7 @@ Since Minecraft does not officially support modding, you must install a supporte
 The following guides will walk you through installing the _Fabric Loader_ for your launcher of choice, which is our recommendation for players that are just getting started with Minecraft modding. Fabric Loader is very minimal out of the box and does not change Minecraft's gameplay or behavior in any manner.
 
 > [!NOTE]
-> These guides are written by the _Fabric Loader team_ (an independent group of volunteers), and clicking the links below will redirect you to their official website. If you have problems with the instructions, please read the next section for information on how you can get help.
+> These guides are written by the _Fabric Loader team_ (an independent group of volunteers), and clicking the links below will redirect you to their official website. If you have problems with the instructions and need help, please join our [Discord server](https://caffeinemc.net/discord) for volunteer assistance.
 
 For detailed instructions on how to install the Fabric Loader, select the launcher you are using below.
 
