@@ -4,7 +4,7 @@ Many resource packs depend on functionality that has historically been provided 
 
 ## Core Shaders
 
-Minecraft's internal shaders are referred to as "Core Shaders" by the community. Some resource packs provide replacements for the game's core shaders, which is not supported when using Sodium. You may receive an in-game warning when attempting to load these resource packs.
+Minecraft's internal shaders are referred to as "Core Shaders" by the community. Some resource packs provide replacements for the game's internal shaders, which is not supported when using Sodium. You may receive an in-game warning when attempting to load these resource packs.
 
 > [!NOTE] 
 > Fun fact: The term "Core Shaders" is a misnomer that appeared because these shaders were used in the transition to  _OpenGL **Core**_, which required all usages of legacy fixed-function rendering code to be replaced with shaders. The most useful way to describe them would be as _internal shaders_, which is how they are referred to in the rest of this page.
