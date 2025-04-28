@@ -20,7 +20,7 @@ Some users have found that Prism Launcher's interface can be a little challengin
 
 This is not an exhaustive list, but represents the launchers we most frequently see issues with. If you are using a launcher mentioned here, then we strongly recommend you instead switch to using one of the high-quality recommendations provided above.
 
-### CurseForge Launcher
+### CurseForge/Overwolf Launcher
 
 The CurseForge Launcher has had a long, troubled history in regards to corporate ownership and software stability. Furthermore, there are a number of issues that remain unresolved, which we believe make it a poor choice when compared to our other recommended picks.
 
