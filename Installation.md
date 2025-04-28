@@ -13,8 +13,8 @@ The following guides will walk you through installing the _Fabric Loader_ for yo
 
 For detailed instructions on how to install the Fabric Loader, select the launcher you are using below.
 
-- [Prism Launcher](https://wiki.fabricmc.net/player:tutorials:third-party:prism) (third-party; recommended)
 - [Modrinth Launcher](https://wiki.fabricmc.net/player:tutorials:third-party:modrinth) (third-party; recommended)
+- [Prism Launcher](https://wiki.fabricmc.net/player:tutorials:third-party:prism) (third-party; recommended)
 - [Official Minecraft Launcher](https://docs.fabricmc.net/players/installing-fabric) (for players who cannot use third-party launchers)
 
 We only provide official support for the launchers mentioned above. If your launcher is not listed here, consider switching to a [recommended third-party launcher](https://github.com/CaffeineMC/sodium/wiki/Supported-Launchers) for the best experience.
