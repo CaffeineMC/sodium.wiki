@@ -4,17 +4,17 @@ However, we also understand that some users may be unwilling or unable to instal
 
 ## 🌟 Recommended third-party launchers
 
-### Prism Launcher [(download)](https://prismlauncher.org/)
-
-Prism Launcher is known to have great compatibility with our mods, and is generally regarded as being a stable, lightweight, and high-quality option for players. The launcher also supports the ability to automatically download and install both mods and mod packs from either CurseForge or Modrinth, meaning that it will be easy to install nearly anything you come across. 
-
-Some users have found that Prism Launcher's interface can be a little challenging to use the first time, so you might want to read the [Getting Started](https://prismlauncher.org/wiki/getting-started/) guide, or continue reading on for our runner-up recommendation.
-
 ### Modrinth Launcher [(download)](https://modrinth.com/)
 
 The Modrinth Launcher has the most streamlined user interface and is arguably the easiest to use option for players who are new to modding. It also allows you to follow the projects and developers you are most interested in, and provides helpful functionality for automatically updating your mods. However, it only supports automatically downloading content from Modrinth, and requires manual installation for mods that are sourced from CurseForge.
 
 Furthermore, while it is the only recommended launcher on this list that allows mod authors to get paid for their work, this comes at the consequence of it having built-in ads enabled by default, which you may find objectionable.
+
+### Prism Launcher [(download)](https://prismlauncher.org/)
+
+Prism Launcher is known to have great compatibility with our mods, and is generally regarded as being a stable, lightweight, and high-quality option for players. The launcher also supports the ability to automatically download and install both mods and mod packs from either CurseForge or Modrinth, meaning that it will be easy to install nearly anything you come across. 
+
+Some users have found that Prism Launcher's interface can be a little challenging to use the first time, so you might want to read the [Getting Started](https://prismlauncher.org/wiki/getting-started/) guide.
 
 ## 💩 Launchers with known issues
 
