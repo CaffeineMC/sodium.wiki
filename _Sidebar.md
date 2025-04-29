@@ -7,6 +7,8 @@
 
 - [Resource Pack Compatibility](Resource-Packs)
 
-- [Known Issues with Third-Party Software](Known-Issues)
+- [Supported Minecraft Versions](Support-Policy)
 
-- [Supported Versions](Support-Policy)
+- [Configuration Files](Configuration-File)
+
+- [Known Issues with Third-Party Software](Known-Issues)
