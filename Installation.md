@@ -1,21 +1,21 @@
 ## Getting Started
 
-Since Minecraft does not officially support modding, you must install a supported _mod loader_ before you can install any mods. Sodium supports many different mod loaders (depending on which version of Minecraft you are playing), but only one mod loader can be used at any given time.
+Since Minecraft does not officially support modding, you must install a supported _mod loader_ before you can install any mods. Sodium currently supports the following mod loaders, depending on the version of Minecraft you want to use.
 
-- Fabric Loader (supported since Minecraft 1.15)
-- Quilt Loader (supported since Minecraft 1.17)
-- NeoForged (supported since Minecraft 1.21)
+- [Fabric Loader](https://fabricmc.net/) is supported since Minecraft 1.15.
+- [Quilt Loader](https://quiltmc.net/) is supported since Minecraft 1.17.
+- [NeoForged](https://neoforged.net/) is supported since Minecraft 1.21 (new!)
 
-The following guides will walk you through installing the _Fabric Loader_ for your launcher of choice, which is our recommendation for players that are just getting started with Minecraft modding. Fabric Loader is very minimal out of the box and does not change Minecraft's gameplay or behavior in any manner.
+This guide will walk you through installing _Fabric Loader_, which is an easy to use, lightweight, and reliable option that does not affect Minecraft's gameplay or behavior in any manner. This is also the best option for players which are new to modding, since it is fully compatible with existing Minecraft save files and nearly all multiplayer servers.
 
 > [!NOTE]
-> These guides are written by the _Fabric Loader team_ (an independent group of volunteers), and clicking the links below will redirect you to their official website. If you have problems with the instructions and need help, please join our [Discord server](https://caffeinemc.net/discord) for volunteer assistance.
+> The following guides are written by the _Fabric Loader team_, an independent group of volunteers. Clicking the links below will redirect you to their official website. If you have problems with the instructions and need help, please consider joining our [Discord server](https://caffeinemc.net/discord) for volunteer assistance.
 
 For detailed instructions on how to install the Fabric Loader, select the launcher you are using below.
 
-- [Modrinth Launcher](https://wiki.fabricmc.net/player:tutorials:third-party:modrinth) (third-party; recommended)
-- [Prism Launcher](https://wiki.fabricmc.net/player:tutorials:third-party:prism) (third-party; recommended)
-- [Official Minecraft Launcher](https://docs.fabricmc.net/players/installing-fabric) (for players who cannot use third-party launchers)
+- [Modrinth Launcher](https://wiki.fabricmc.net/player:tutorials:third-party:modrinth) (third-party; recommended for new players, and helps supports mod developers)
+- [Prism Launcher](https://wiki.fabricmc.net/player:tutorials:third-party:prism) (third-party; recommended for users who don't like ads or have advanced needs)
+- [Official Minecraft Launcher](https://docs.fabricmc.net/players/installing-fabric) (for players who cannot use other third-party launchers)
 
 We only provide official support for the launchers mentioned above. If your launcher is not listed here, consider switching to a [recommended third-party launcher](https://github.com/CaffeineMC/sodium/wiki/Supported-Launchers) for the best experience.
 
@@ -23,7 +23,7 @@ We only provide official support for the launchers mentioned above. If your laun
 
 ### Installing Additional Language Support
 
-Currently, Sodium does not provide support for languages other than English. You can install a [resource pack](https://modrinth.com/resourcepack/translations-for-sodium) to add support for 45+ spoken languages, including Spanish, Russian, Chinese, and many more. We intend to improve language support in a future version of Sodium.
+As of the time of writing, Sodium does not provide support for languages other than English. You can install a [resource pack](https://modrinth.com/resourcepack/translations-for-sodium) (maintained by the community) to add support for 45+ additional languages.
  
 ### Installing Additional Mods
 
@@ -38,7 +38,7 @@ Many players will want to install additional third-party mods to further enhance
 
 #### Shader Packs
 
-You can install the [Iris Shaders](https://modrinth.com/mod/iris) mod, which builds on top of Sodium's great performance to provide support for _OptiFine-style shader packs_. If this is your first time using shader packs, consider looking at [Modrinth's website](https://modrinth.com/shaders) for compatible options.
+You can install the [Iris Shaders](https://modrinth.com/mod/iris) mod, which builds on top of Sodium's great performance to provide support for _OptiFine-style shader packs_. If this is your first time using shader packs, consider looking at [Modrinth's website](https://modrinth.com/shaders) for compatible options, and read the [Iris usage guide](https://github.com/IrisShaders/Iris/blob/multiloader-new/docs/guide.md#using-iris) for information on how to install and use shaders.
 
 > [!WARNING]
 > Shader packs are typically very resource demanding, requiring a powerful computer for good performance. You may need to reduce your render distance and use a lower-quality graphical preset for a good experience. 
