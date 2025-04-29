@@ -24,9 +24,6 @@ The rest of this guide will walk you through installing _Fabric Loader_, which i
 - [Installing Fabric Loader for the Minecraft Launcher](https://docs.fabricmc.net/players/installing-fabric)
    - Since the official launcher has no support for installing mods automatically, you will need to [download Sodium from Modrinth](https://modrinth.com/mod/sodium), and then [copy it to your mods folder](https://docs.fabricmc.net/players/installing-mods).
 
-> [!NOTE]
-> If you have problems with the instructions and need help, please consider joining our [Discord server](https://caffeinemc.net/discord) for volunteer assistance.
-
 ## Next Steps (optional)
 
 ### Installing Additional Language Support
