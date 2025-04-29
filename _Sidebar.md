@@ -5,10 +5,10 @@
   - [AMD GPUs](Driver-Compatibility#amd-gpus)
   - [Intel GPUs](Driver-Compatibility#intel-gpus)
 
-- [Resource Pack Compatibility](Resource-Packs)
-
 - [Supported Minecraft Versions](Support-Policy)
 
-- [Configuration Files](Configuration-File)
+- [Supported Minecraft Launchers](Supported-Launchers)
 
-- [Known Issues with Third-Party Software](Known-Issues)
+- [About Resource Packs](Resource-Packs)
+
+- [Configuration Files](Configuration-File)
