@@ -57,8 +57,8 @@ These mods allow many resource packs (which have historically required the use o
 - [Continuity](https://modrinth.com/mod/continuity) -- adds support for OptiFine's Connected Textures Format (CTM).
 - [CIT Resewn](https://modrinth.com/mod/cit-resewn) -- adds support for OptiFine's Custom Item Textures (CIT).
 - [Polytone](https://modrinth.com/mod/polytone) -- adds support for OptiFine's custom lightmap, colormap, and soundmap functionality. 
-- [LambBetterGrass](https://modrinth.com/mod/lambdabettergrass) -- implements a richer version of OptiFine's "Better Grass" feature, and provides backwards compatibility for resource packs that use it.
-- [LambDynamicLights](https://modrinth.com/mod/lambdabettergrass) -- implements a richer version of OptiFine's "Dynamic Lighting" feature, which allows players and mobs that hold light-emitting items to illuminate the world in real-time.
+- [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) -- implements a richer version of OptiFine's "Better Grass" feature, and provides backwards compatibility for resource packs that use it.
+- [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) -- implements a richer version of OptiFine's "Dynamic Lighting" feature, which allows players and mobs that hold light-emitting items to illuminate the world in real-time.
 
 ---
 
