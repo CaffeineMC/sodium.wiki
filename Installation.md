@@ -59,6 +59,7 @@ These mods allow many resource packs (which have historically required the use o
 - [Polytone](https://modrinth.com/mod/polytone) -- adds support for OptiFine's custom lightmap, colormap, and soundmap functionality. 
 - [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) -- implements a richer version of OptiFine's "Better Grass" feature, and provides backwards compatibility for resource packs that use it.
 - [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) -- implements a richer version of OptiFine's "Dynamic Lighting" feature, which allows players and mobs that hold light-emitting items to illuminate the world in real-time.
+- [FabricSkyboxes](https://modrinth.com/mod/nuit) and [FabricSkyboxes Interop](https://modrinth.com/mod/nuit-interop) -- adds the ability for resource packs to change how the sky looks, and provides compatibility with resource packs that use the OptiFine format for custom skies.
 
 ---
 
