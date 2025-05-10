@@ -37,7 +37,9 @@ Additionally, there are reports of performance issues and graphical glitches tha
 
 ### Feather Client
 
-There are many reports that using Sodium with the Feather Client will cause the game to crash at startup with the message "WGL: Failed to create OpenGL context." Furthermore, it is a frequent occurrence that the launcher will automatically update Sodium as soon as we publish an update, which often breaks their launcher and prevents the game from starting correctly.
+Feather Client frequently breaks when mod authors update their mods, which can cause a working installation to become irreparably broken (due to forced automatic updates) until their team fixes the problem.
+
+Additionally, there are many reports that using Sodium with the Feather Client will cause the game to crash at startup with the message "WGL: Failed to create OpenGL context." Furthermore, it is a frequent occurrence that the launcher will automatically update Sodium as soon as we publish an update, which often breaks their launcher and prevents the game from starting correctly.
 
 Much like Lunar Client, we strongly recommend players use one of the launchers from our recommended picks above. The Minecraft community maintains a list of [alternative, free mods](https://microcontrollersdev.github.io/Alternatives/latest/feather/) for functionality provided by the Feather Client.
 
