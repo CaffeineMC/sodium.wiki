@@ -33,13 +33,13 @@ The CurseForge Launcher has had a long, troubled history in regards to corporate
 
 For reasons we don't understand, the Lunar Client appears to modify the behavior of Fabric Loader in a way that causes some mods to crash at startup with errors about missing mods. The most frequent example of this problem occurs when installing the _Distant Horizons_ mod, where it complains at startup about _Indium_ being absent, even though the user has installed a recent enough version of _Sodium_ that should not require the other mod.
 
-Additionally, there are reports of performance issues and graphical glitches that only occur when using Lunar Client. For this reason, we advise that users looking for the best experience with Sodium and other mods instead prefer to use one of our recommended picks above.
+Additionally, there are reports of performance issues and graphical glitches that only occur when using Lunar Client. For this reason, we advise that users looking for the best experience with Sodium and other mods instead prefer to use one of our recommended picks above. The Minecraft community maintains a list of [alternative, free mods](https://microcontrollersdev.github.io/Alternatives/latest/lunar/) for functionality provided by Lunar Client.
 
 ### Feather Client
 
 There are many reports that using Sodium with the Feather Client will cause the game to crash at startup with the message "WGL: Failed to create OpenGL context." Furthermore, it is a frequent occurrence that the launcher will automatically update Sodium as soon as we publish an update, which often breaks their launcher and prevents the game from starting correctly.
 
-Much like Lunar Client, we strongly recommend players use one of the launchers from our recommended picks above.
+Much like Lunar Client, we strongly recommend players use one of the launchers from our recommended picks above. The Minecraft community maintains a list of [alternative, free mods](https://microcontrollersdev.github.io/Alternatives/latest/feather/) for functionality provided by the Feather Client.
 
 ## :iphone: Mobile Launchers
 
