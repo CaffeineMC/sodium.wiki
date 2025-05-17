@@ -2,7 +2,7 @@ For the best experience, we encourage you to use one of the recommended third-pa
 
 However, we also understand that some users may be unwilling or unable to install other launchers, especially if their Minecraft account is managed by a parental guardian. If this is the case, you can always use the [official Minecraft launcher](https://www.minecraft.net/en-us/download) to install your mods, which comes with the same level of support from our team.
 
-## 🌟 Recommended third-party launchers
+## :star2: Recommended third-party launchers
 
 ### Modrinth Launcher [(download)](https://modrinth.com/)
 
@@ -16,7 +16,7 @@ Prism Launcher is known to have great compatibility with our mods, and is genera
 
 Some users have found that Prism Launcher's interface can be a little challenging to use the first time, so you might want to read the [Getting Started](https://prismlauncher.org/wiki/getting-started/) guide.
 
-## 💩 Launchers with known issues
+## :poop: Launchers with known issues
 
 This is not an exhaustive list, but represents the launchers we most frequently see issues with. If you are using a launcher mentioned here, then we strongly encourage you to switch to using one of the recommended launchers mentioned above.
 
@@ -47,7 +47,7 @@ Much like Lunar Client, we strongly recommend players use one of the launchers f
 
 This includes any launcher that allows for running _Minecraft: Java Edition_ on Android or iOS devices, the most common of which is PojavLauncher. These launchers will very likely not work correctly and they suffer from unavoidable issues that prevent Sodium from working optimally. If you encounter issues with mods, you should report them to the maintainers of the mobile launcher you are using, and not to mod developers directly.
 
-## 🏴‍☠️ Cracked Launchers
+## :pirate_flag: Cracked Launchers
 
 We do not provide support for any launcher that enables [software piracy](https://en.wikipedia.org/wiki/Online_piracy), which is referred to as a "cracked" launcher. These launchers are often full of issues, and make modifications to the game that interfere with the proper functioning of other mods. **We do not provide support for cracked launchers, and asking for help regarding such a launcher will result in a permanent ban from our community.**
 
