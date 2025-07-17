@@ -2,19 +2,19 @@
 
 Last updated: July 17th, 2025
 
-| Minecraft          | Fabric                | NeoForge           | "Classic" Forge     |
-| ------------------ | --------------------- | ------------------ | ------------------- |
-| 1.21.8             | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
-| 1.21.5 - 1.21.7    | ⚠️ Deprecated         | ⚠️ Deprecated       | 🚫 Unavailable      |
-| 1.21.4             | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
-| 1.21.2 - 1.21.3    | ⚠️ Deprecated         | ⚠️ Deprecated       | 🚫 Unavailable      |
-| 1.21.1             | ✅ Current            | ✅ Current          | 🚫 Unavailable      |
-| 1.21.0             | ⚠️ Deprecated         | ⚠️ Deprecated       | 🚫 Unavailable      |
-| 1.20.2 - 1.20.6    | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
-| 1.20.1             | ❄️ Long-term support  | ⚠️ Deprecated       | ⚠️ Deprecated       |
-| 1.20.0             | ⚠️ Deprecated         | n/a                | 🚫 Unavailable      |
-| 1.19.x and older   | ⚠️ Deprecated         | n/a                | 🚫 Unavailable      |
-| 1.15.x and older   | 🚫 Unavailable        | n/a                | 🚫 Unavailable      |
+
+| Minecraft version  | Fabric/Quilt          | NeoForge           |
+| ------------------ | --------------------- | ------------------ |
+| 1.21.8             | ✅ Current            | ✅ Current         |
+| 1.21.5 - 1.21.7    | ⚠️ Deprecated         | ⚠️ Deprecated      |
+| 1.21.4             | ✅ Current            | ✅ Current         |
+| 1.21.2 - 1.21.3    | ⚠️ Deprecated         | ⚠️ Deprecated      |
+| 1.21.1             | ✅ Current            | ✅ Current         |
+| 1.21.0             | ⚠️ Deprecated         | ⚠️ Deprecated      |
+| 1.20.2 - 1.20.6    | ⚠️ Deprecated         | 🚫 Unavailable     |
+| 1.20.1             | ❄️ Long-term support  | n/a                |
+| 1.19.x and older   | ⚠️ Deprecated         | n/a                |
+| 1.15.x and older   | 🚫 Unavailable        | n/a                |
 
 ------
 
