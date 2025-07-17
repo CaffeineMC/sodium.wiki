@@ -1,6 +1,6 @@
 ### Quick Reference 
 
-Last updated: November 1st, 2024
+Last updated: July 17th, 2025
 
 | Minecraft          | Fabric                | NeoForge           | "Classic" Forge     |
 | ------------------ | --------------------- | ------------------ | ------------------- |
