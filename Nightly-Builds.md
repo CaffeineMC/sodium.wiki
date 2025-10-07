@@ -4,6 +4,7 @@
 > **Mod compatibility is not guaranteed**, and mods with tight integration into Sodium's internals are extremely liable to breaking at any time without notice. You may need to download bleeding-edge versions of your other mods, or directly build them from source.  
 
 ## Trunk
+![Build status](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml/badge.svg?branch=dev)
 
 - [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/dev/sodium-artifacts-dev.zip)
 - [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3Adev)
@@ -21,6 +22,7 @@ These branches correspond to versions of Minecraft which our team is actively su
 
 - Minecraft 1.21.9: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.9%2Fstable/sodium-artifacts-1.21.9-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.9%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.21.9/stable)
 - Minecraft 1.21.1: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.1%2Fstable/sodium-artifacts-1.21.1-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.1%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.21.1/stable)
+
 
 ### Inactive Branches
 
