@@ -30,3 +30,6 @@ These versions are historical only and won't receive future updates. There may o
 
 ##### 🚫 Unavailable
 There are no downloads available for these versions. 
+
+##### 🥚 Incubating
+These versions are a work-in-progress and not yet considered stable enough for general use. There is limited official support provided, and users are expected to have expert skills.
