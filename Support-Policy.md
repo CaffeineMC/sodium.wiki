@@ -1,12 +1,13 @@
 ### Quick Reference 
 
-Last updated: July 17th, 2025
+Last updated: October 7th, 2025
 
 
 | Minecraft version  | Fabric/Quilt          | NeoForge           |
 | ------------------ | --------------------- | ------------------ |
-| 1.21.9             | ✅ Current            | ✅ Current         |
-| 1.21.2 - 1.21.8    | ⚠️ Deprecated         | ⚠️ Deprecated      |
+| 1.21.9             | ✅ Current            | 🥚 Incubating      |
+| 1.21.8             | ✅ Current            | ✅ Current         |
+| 1.21.2 - 1.21.7    | ⚠️ Deprecated         | ⚠️ Deprecated      |
 | 1.21.1             | ✅ Current            | ✅ Current         |
 | 1.21.0             | ⚠️ Deprecated         | ⚠️ Deprecated      |
 | 1.20.2 - 1.20.6    | ⚠️ Deprecated         | 🚫 Unavailable     |
