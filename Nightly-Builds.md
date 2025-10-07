@@ -19,7 +19,7 @@ These branches correspond to versions of Minecraft which our team is actively su
 
 ### Inactive Branches
 
-These branches are for versions of Minecraft that our team have since stopped providing support for. There may sometimes be additional improvements that have not made it into a release build, intended for users with special needs, but it is generally rare.
+These branches are for versions of Minecraft that our team have since stopped providing support for. There may sometimes be additional improvements that have not made it into a tagged release intended for users with special needs, but it is generally rare.
 
 Please note that some of these branches may be very old and will not have received changes in quite some time. Because of this, the links to download pre-built binaries may have expired, and you may need to compile from source instead.
 
