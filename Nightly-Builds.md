@@ -1,3 +1,8 @@
+> [!WARNING]
+> **All downloads on this page come with no warranty or support.** Since they are automatically built from the latest source code with no human oversight, they may very well contain serious bugs, performance issues, or other problems that make them unsuitable for general use. That said, we generally try very hard to avoid breaking anything too much.
+>
+> **Mod compatibility is not guaranteed**, and mods with tight integration into Sodium's internals are extremely liable to breaking at any time without notice. You may need to download bleeding-edge versions of your other mods, or directly build them from source.  
+
 ## Trunk
 
 - [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/dev/sodium-artifacts-dev.zip)
