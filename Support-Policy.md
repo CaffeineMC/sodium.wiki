@@ -5,7 +5,7 @@ Last updated: November 6th, 2025
 
 | Minecraft version  | Fabric/Quilt          | NeoForge           |
 | ------------------ | --------------------- | ------------------ |
-| 1.21.9 - 1.21.10   | ✅ Mainline           | ✅ Mainline        |
+| 1.21.9 - 1.21.10   | ✅ Current            | ✅ Current         |
 | 1.21.8             | ⚠️ Deprecated         | ⚠️ Deprecated      |
 | 1.21.2 - 1.21.7    | ⚠️ Deprecated         | ⚠️ Deprecated      |
 | 1.21.1             | ❄️ Stable (0.6.x)     | ❄️ Stable (0.6.x)  |
@@ -19,8 +19,8 @@ Last updated: November 6th, 2025
 
 ### About our support policy
 
-##### ✅ Mainline
-These versions are part of the _Mainline_ branch of development, and will receive updates for the latest features, optimizations, and bug fixes.
+##### ✅ Current
+These versions are part of the current branch of development, and will receive updates for the latest features, optimizations, and bug fixes as they become available.
 
 ##### ❄️ Stable
 These versions have been moved to a slower, more stable branch of development. They still receive bug fixes and maintenance where needed, but we limit breaking changes as to avoid disrupting other mods that may not receive further updates on this version.
