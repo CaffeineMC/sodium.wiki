@@ -5,8 +5,7 @@ Last updated: November 6th, 2025
 
 | Minecraft version  | Fabric/Quilt          | NeoForge           |
 | ------------------ | --------------------- | ------------------ |
-| 1.21.10            | ✅ Current            | ✅ Current         |
-| 1.21.9             | ✅ Current            | 🚫 Unavailable     |
+| 1.21.9 - 1.21.10   | ✅ Mainline           | ✅ Mainline        |
 | 1.21.8             | ⚠️ Deprecated         | ⚠️ Deprecated      |
 | 1.21.2 - 1.21.7    | ⚠️ Deprecated         | ⚠️ Deprecated      |
 | 1.21.1             | ❄️ Stable (0.6.x)     | ❄️ Stable (0.6.x)  |
@@ -20,17 +19,17 @@ Last updated: November 6th, 2025
 
 ### About our support policy
 
-##### ✅ Current
-These versions are officially supported by our team, and will receive updates for new features, optimizations, and bug fixes.
+##### ✅ Mainline
+These versions are part of the _Mainline_ branch of development, and will receive updates for the latest features, optimizations, and bug fixes.
 
 ##### ❄️ Stable
-These versions are officially supported by our team, but will generally only receive updates for bug fixes and maintenance.
+These versions have been moved to a slower, more stable branch of development. They still receive bug fixes and maintenance where needed, but we limit breaking changes as to avoid disrupting other mods that may not receive further updates on this version.
 
 ##### ⚠️ Deprecated
-These versions are historical only and won't receive future updates. There may only be limited community support available.
+These versions are historical only and won't receive future updates.
 
 ##### 🚫 Unavailable
 There are no downloads available for these versions. 
 
 ##### 🥚 Incubating
-These versions are a work-in-progress and not yet considered suitable for general use. There is limited official support provided, and users are expected to have expert skills.
+These versions are provided by a work-in-progress branch and not yet considered suitable for general use. There is limited official support provided, and users are expected to have expert skills.
