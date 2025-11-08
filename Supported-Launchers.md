@@ -2,6 +2,9 @@ For the best experience, we encourage you to use one of the recommended third-pa
 
 However, we also understand that some users may be unwilling or unable to install other launchers, especially if their Minecraft account is managed by a parental guardian. If this is the case, you can always use the [official Minecraft launcher](https://www.minecraft.net/en-us/download) to install your mods, which comes with the same level of support from our team.
 
+> [!WARNING]
+> We do not provide any support for third-party _"PVP" clients_ (such as Feather, Lunar, etc) and you will likely experience issues with them. Furthermore, those launchers do not financially support the developers which make all the great mods you've come to appreciate, and cause an immense burden on the rest of the community to provide player support for their issues.
+
 ## :star2: Recommended third-party launchers
 
 ### Modrinth Launcher [(download)](https://modrinth.com/)
