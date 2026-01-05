@@ -12,3 +12,5 @@
 - [About Resource Packs](Resource-Packs)
 
 - [Configuration Files](Configuration-File)
+
+- [Maven & Config API](CaffeineMC-Maven-&-Config-API)
