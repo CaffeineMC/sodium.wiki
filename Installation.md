@@ -38,7 +38,7 @@ Many players will want to install additional third-party mods to further enhance
 >
 > There is a difference between the _Fabric Loader_ (what loads your mods) and the _Fabric APIs_ (what people build their mods on top of.) Because of this, most of the mods mentioned here will require that you also install the [Fabric API](https://modrinth.com/mod/fabric-api) to your mods folder.
 >
-> Additionally, **if you are using Minecraft 1.20 or older and intend to use other Fabric mods**, you should make sure that you install the [Indium mod](https://modrinth.com/mod/indium), which provides necessary functionality needed for compatibility with many other mods.
+> Additionally, **if you are using Sodium 0.5.x and Minecraft 1.20 or older and intend to use other Fabric mods**, you should make sure that you install the [Indium mod](https://modrinth.com/mod/indium), which provides necessary functionality needed for compatibility with many other mods. Indium is not longer necessary as of Sodium 0.6.x.
 > 
 
 #### Shader Packs
