@@ -20,7 +20,7 @@ For each version of Minecraft that we provide support for, a "release" branch wi
 
 These branches correspond to versions of Minecraft which our team is actively supporting. For more information about which versions are supported, see the [Support Policy](https://github.com/CaffeineMC/sodium/wiki/Support-Policy).
 
-- Minecraft 1.21.9: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.9%2Fstable/sodium-artifacts-1.21.9-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.9%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.21.9/stable)
+
 - Minecraft 1.21.1: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.1%2Fstable/sodium-artifacts-1.21.1-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.1%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.21.1/stable)
 
 
@@ -30,6 +30,9 @@ These branches are for versions of Minecraft that our team have since stopped pr
 
 Please note that some of these branches may be very old and will not have received changes in quite some time. Because of this, the links to download pre-built binaries may have expired, and you may need to compile from source instead.
 
+- Minecraft 1.21.11: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.11%2Fstable/sodium-artifacts-1.21.11-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.11%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.21.11/stable)
+- Minecraft 1.21.9: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.9%2Fstable/sodium-artifacts-1.21.9-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.9%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.21.9/stable)
+- Minecraft 1.21.8: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.8%2Fstable/sodium-artifacts-1.21.8-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.8%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.21.8/stable)
 - Minecraft 1.21.6: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.6%2Fstable/sodium-artifacts-1.21.6-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.6%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.20.6/stable)
 - Minecraft 1.21.5: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.5%2Fstable/sodium-artifacts-1.21.5-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.5%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.20.5/stable)
 - Minecraft 1.21.4: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.4%2Fstable/sodium-artifacts-1.21.4-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.4%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.20.4/stable)
