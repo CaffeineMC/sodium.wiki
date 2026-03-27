@@ -3,8 +3,9 @@
 Last updated: November 6th, 2025
 
 
-| Minecraft version  | Fabric          | NeoForge           |
+| Minecraft version  | Fabric                | NeoForge           |
 | ------------------ | --------------------- | ------------------ |
+| 26.1               | ✅ Current            | ✅ Current         |
 | 1.21.11            | ✅ Current            | ✅ Current         |
 | 1.21.2 - 1.21.10   | ⚠️ Deprecated         | ⚠️ Deprecated      |
 | 1.21.1             | ❄️ Stable (0.6.x)     | ❄️ Stable (0.6.x)  |
