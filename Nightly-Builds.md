@@ -3,7 +3,7 @@
 >
 > **Mod compatibility is not guaranteed**, and mods with tight integration into Sodium's internals are extremely liable to breaking at any time without notice. You may need to download bleeding-edge versions of your other mods, or directly build them from source.  
 
-## Trunk
+## Trunk (Minecraft 26.1)
 ![Build status](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml/badge.svg?branch=dev)
 
 - [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/dev/sodium-artifacts-dev.zip)
