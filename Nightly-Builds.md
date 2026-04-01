@@ -16,17 +16,18 @@ The name "trunk" refers to the branch which all other branches are derived from.
 
 For each version of Minecraft that we provide support for, a "release" branch will be created from trunk. The release branch will have changes cherry-picked from trunk as needed, and any version-specific changes will also live on these branches.
 
+For more information about how we are maintaining each branch, see the [Support Policy](https://github.com/CaffeineMC/sodium/wiki/Support-Policy).
+
 ### Active Branches
 
-These branches correspond to versions of Minecraft which our team is actively supporting. For more information about which versions are supported, see the [Support Policy](https://github.com/CaffeineMC/sodium/wiki/Support-Policy).
-
+These branches correspond to versions of Minecraft which our team is actively supporting.
 
 - Minecraft 1.21.1: [Download latest build](https://nightly.link/CaffeineMC/sodium/workflows/build-commit/1.21.1%2Fstable/sodium-artifacts-1.21.1-stable.zip), [View all builds](https://github.com/CaffeineMC/sodium/actions/workflows/build-commit.yml?query=branch%3A1.21.1%2Fstable), or [View source](https://github.com/CaffeineMC/sodium/tree/1.21.1/stable)
 
 
 ### Inactive Branches
 
-These branches are for versions of Minecraft that our team have since stopped providing support for. There may sometimes be additional improvements that have not made it into a tagged release intended for users with special needs, but it is generally rare.
+These branches are for versions of Minecraft that our team have since stopped providing support for.
 
 Please note that some of these branches may be very old and will not have received changes in quite some time. Because of this, the links to download pre-built binaries may have expired, and you may need to compile from source instead.
 
