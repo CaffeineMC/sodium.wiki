@@ -12,7 +12,6 @@ To install Minecraft mods, you will need to use a supported _launcher_. For the 
 Since Minecraft does not officially support modding, you must install a supported _mod loader_ before you can install any mods. Sodium currently supports the following mod loaders, depending on the version of Minecraft you want to use.
 
 - :star: [Fabric Loader](https://fabricmc.net/) is supported since Minecraft 1.15, and currently provides the best performance and user experience with our mods.
-- [Quilt Loader](https://quiltmc.net/) is supported since Minecraft 1.17.
 - [NeoForge](https://neoforged.net/) is supported since Minecraft 1.21.
 
 The rest of this guide will walk you through installing _Fabric Loader_, which is an easy to use, lightweight, and reliable option that does not affect Minecraft's gameplay or behavior in any manner. This is also the best option for players which are new to modding, since it is fully compatible with existing Minecraft save files and nearly all multiplayer servers.
