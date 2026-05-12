@@ -1,11 +1,11 @@
 ### Quick Reference 
 
-Last updated: March 27, 2026
+Last updated: May 12, 2026
 
 
 | Minecraft version  | Fabric                | NeoForge           |
 | ------------------ | --------------------- | ------------------ |
-| 26.1               | ✅ Current            | 🥚 Incubating      |
+| 26.1               | ✅ Current            | ✅ Current         |
 | 1.21.11            | ✅ Current            | ✅ Current         |
 | 1.21.2 - 1.21.10   | ⚠️ Deprecated         | ⚠️ Deprecated      |
 | 1.21.1             | ❄️ Stable (0.6.x)     | ❄️ Stable (0.6.x)  |
