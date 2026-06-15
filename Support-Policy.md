@@ -2,18 +2,18 @@
 
 Last updated: May 12, 2026
 
-
-| Minecraft version  | Fabric                | NeoForge           |
-| ------------------ | --------------------- | ------------------ |
-| 26.1               | ✅ Current            | ✅ Current         |
-| 1.21.11            | ✅ Current            | ✅ Current         |
-| 1.21.2 - 1.21.10   | ⚠️ Deprecated         | ⚠️ Deprecated      |
-| 1.21.1             | ❄️ Stable (0.6.x)     | ❄️ Stable (0.6.x)  |
-| 1.21.0             | ⚠️ Deprecated         | ⚠️ Deprecated      |
-| 1.20.2 - 1.20.6    | ⚠️ Deprecated         | 🚫 Unavailable     |
-| 1.20.1             | ❄️ Stable (0.5.x)     | n/a                |
-| 1.19.x and older   | ⚠️ Deprecated         | n/a                |
-| 1.15.x and older   | 🚫 Unavailable        | n/a                |
+| Minecraft version | Fabric              | NeoForge            |
+| ----------------- | ------------------- | ------------------- |
+| 26.2              | ✅ Current          | ✅ Current          |
+| 26.1.x            | ✅ Current          | ✅ Current          |
+| 1.21.11           | ❄️ Stable (0.8.x)   | ❄️ Stable (0.8.x)   |
+| 1.21.2 - 1.21.10  | ⚠️ Deprecated       | ⚠️ Deprecated       |
+| 1.21.1            | ✅ Backport (0.8.x) | ✅ Backport (0.8.x) |
+| 1.21.0            | ⚠️ Deprecated       | ⚠️ Deprecated       |
+| 1.20.2 - 1.20.6   | ⚠️ Deprecated       | 🚫 Unavailable      |
+| 1.20.1            | ❄️ Stable (0.5.x)   | n/a                 |
+| 1.19.x and older  | ⚠️ Deprecated       | n/a                 |
+| 1.15.x and older  | 🚫 Unavailable      | n/a                 |
 
 ------
 
