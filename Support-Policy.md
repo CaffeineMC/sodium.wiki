@@ -1,6 +1,6 @@
 ### Quick Reference 
 
-Last updated: May 12, 2026
+Last updated: June 16th, 2026
 
 | Minecraft version | Fabric              | NeoForge            |
 | ----------------- | ------------------- | ------------------- |
