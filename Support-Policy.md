@@ -26,10 +26,10 @@ These versions are part of the current branch of development, and will receive u
 These versions have been moved to a slower, more stable branch of development, where they are still maintained and receive occasional improvements and new optimizations. We try to avoid making breaking changes on these branches to maintain compatibility with other mods that may no longer be receiving updates.
 
 ##### 🪾 Deprecated (unsupported)
-These versions are historical only and won't receive future updates. No support is provided, but limited community support may be available.
+These versions are historical only and won't receive future updates. No support from our team is provided, but limited support from the wider community may still be available.
 
 ##### 🥚 Incubating (limited support)
-These versions are provided by a work-in-progress branch and not yet considered suitable for general use. Limited support is provided, under the expectation that users have the necessary debugging skills.
+These versions are provided by a work-in-progress branch and not yet considered suitable for general use. Limited support is provided by our team, under the expectation that users have the necessary debugging skills.
 
 ------
 
