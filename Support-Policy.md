@@ -1,11 +1,13 @@
 ### Quick Reference 
 
-Last updated: June 16th, 2026
+Last updated: December 22nd, 2026
 
 | Minecraft version | Fabric              | NeoForge             |
 | ----------------- | ------------------- | -------------------- |
-| 26.2.x            | 🌟 Current          | 🌟 Current           |
-| 26.1.x            | 🌟 Current          | 🌟 Current           |
+| 26.4.x            | 🌟 Current          | 🌟 Current           |
+| 26.3.x            | 🌟 Current          | 🌟 Current           |
+| 26.2.x            | 🌳 Branched (0.9.x) | 🌳 Branched (0.9.x)  |
+| 26.1.x            | 🌳 Branched (0.9.x) | 🌳 Branched (0.9.x)  |
 | 1.21.11           | 🌳 Branched (0.8.x) | 🌳 Branched (0.8.x)  |
 | 1.21.2 - 1.21.10  | 🪾 Deprecated       | 🪾 Deprecated        |
 | 1.21.1            | 🌳 Branched (0.8.x) | 🌳 Branched (0.8.x)  |
